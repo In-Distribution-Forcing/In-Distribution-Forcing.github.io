@@ -112,11 +112,12 @@ body {
 }
 .hero-venue {
   font-family: "JetBrains Mono", monospace;
-  font-size: 13px;
+  font-size: 18px;
+  font-weight: 700; 
   color: var(--accent);
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  margin: 0 0 12px;
+  letter-spacing: 0.06em;
+  margin: 0 0 16px;
 }
 .hero-title {
   font-family: "Google Sans", sans-serif;
